@@ -1,0 +1,5 @@
+server/
+deploy/
+Dockerfile
+docker-compose.yml
+assets/img/src/
