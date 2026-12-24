@@ -1,0 +1,17 @@
+# never bake secrets or the live database into the image
+.env
+server/.env
+server/data/
+deploy/
+
+# not needed to run the shop
+assets/img/src/
+_v1/
+_*.html
+README.md
+Dockerfile
+docker-compose.yml
+.git/
+.vscode/
+.DS_Store
+Thumbs.db

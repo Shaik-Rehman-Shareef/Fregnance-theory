@@ -1,0 +1,41 @@
+# Runs the shop 24/7 on a server (VPS) with HTTPS:
+#   1. point your domain's DNS (A record) at the server
+#   2. create a file named .env next to this one:
+#        DOMAIN=fragrancetheory.in
+#        ADMIN_PASSWORD=choose-a-long-password     (first start only)
+#        ADMIN_PATH=studio-pick-something-private
+#   3. docker compose up -d --build
+# Both services restart on their own after a crash or a reboot.
+services:
+  shop:
+    build: .
+    restart: unless-stopped
+    environment:
+      TRUST_PROXY: "1"
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      ADMIN_PATH: ${ADMIN_PATH:-}
+      PUBLIC_ORIGIN: https://${DOMAIN:?set DOMAIN in .env}
+    volumes:
+      - shop-data:/data            # orders, settings, sign-ups + daily backups
+    expose:
+      - "3000"
+
+  caddy:                           # HTTPS certificates, renewed automatically
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      - shop
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  shop-data:
+  caddy-data:
+  caddy-config:

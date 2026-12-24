@@ -1,0 +1,13 @@
+{
+  "name": "fragrance-theory-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fragrance Theory shop server: storefront, orders, coupons and the private store admin. No dependencies.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js"
+  }
+}

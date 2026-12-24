@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fragrance Theory — Elegance in every drop</title>
+  <meta name="description" content="Fragrance Theory — luxury perfumes and attars crafted to leave a lasting impression. Free shipping across India.">
+  <meta name="theme-color" content="#FBF7F1">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/logo.png">
+  <link rel="preload" as="image" href="assets/img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js', 'is-intro');</script>
+</head>
+<body>
+  <!-- Opening curtain: shown on every page load; drawn and removed by intro.js -->
+  <div class="intro" data-intro aria-hidden="true">
+    <canvas class="intro__gl"></canvas>
+    <div class="intro__brand">
+      <img class="intro__logo" src="assets/img/logo.png" width="520" height="548" alt="">
+      <span class="intro__name">Fragrance Theory</span>
+      <span class="intro__tag">Elegance in every drop</span>
+    </div>
+  </div>
+  <script src="assets/js/intro.js"></script>
+  <a class="skip" href="#/" data-skip>Skip to content</a>
+
+  <!-- Shared SVG paints (gold, glass, satin) -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="ftGold" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0" stop-color="#7A5A26"/><stop offset=".22" stop-color="#D6B56C"/><stop offset=".42" stop-color="#F5E5B4"/>
+        <stop offset=".6" stop-color="#B68E48"/><stop offset=".82" stop-color="#E2C17C"/><stop offset="1" stop-color="#6E4F20"/>
+      </linearGradient>
+      <linearGradient id="ftGoldV" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#F1DFA8"/><stop offset=".45" stop-color="#C29A55"/><stop offset="1" stop-color="#7E5E2A"/>
+      </linearGradient>
+      <linearGradient id="ftShadeH" x1="0" x2="1">
+        <stop offset="0" stop-color="#000" stop-opacity=".36"/><stop offset=".18" stop-color="#000" stop-opacity=".07"/>
+        <stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset=".8" stop-color="#000" stop-opacity=".1"/>
+        <stop offset="1" stop-color="#000" stop-opacity=".4"/>
+      </linearGradient>
+      <linearGradient id="ftShadeV" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/>
+        <stop offset="1" stop-color="#000" stop-opacity=".26"/>
+      </linearGradient>
+      <linearGradient id="ftShine" x1="0" x2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".62"/>
+        <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="ftCrystal" x1="0" x2="1" y1="0" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity=".96"/><stop offset=".5" stop-color="#ECE7DF" stop-opacity=".8"/>
+        <stop offset="1" stop-color="#C9C1B6" stop-opacity=".9"/>
+      </linearGradient>
+      <!-- ingredient paints (hero platform) -->
+      <radialGradient id="ftJas" cx=".5" cy=".85" r=".9"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#FBF5E6"/><stop offset="1" stop-color="#E6D6B4"/></radialGradient>
+      <radialGradient id="ftRose" cx=".35" cy=".35" r=".8"><stop offset="0" stop-color="#F9C3CB"/><stop offset=".55" stop-color="#DC6A82"/><stop offset="1" stop-color="#9A2A44"/></radialGradient>
+      <linearGradient id="ftWood" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C89062"/><stop offset=".45" stop-color="#94603A"/><stop offset="1" stop-color="#5A3218"/></linearGradient>
+      <linearGradient id="ftCinn" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#CF8650"/><stop offset=".5" stop-color="#94481F"/><stop offset="1" stop-color="#5A2A10"/></linearGradient>
+      <radialGradient id="ftAnise" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#B57A48"/><stop offset="1" stop-color="#5E3218"/></radialGradient>
+      <linearGradient id="ftLeaf" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#A9C287"/><stop offset="1" stop-color="#587A3E"/></linearGradient>
+      <radialGradient id="ftFloor" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="#3B2A1E" stop-opacity=".3"/><stop offset="1" stop-color="#3B2A1E" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+  </svg>
+
+  <div class="announce" role="region" aria-label="Announcements">
+    <div class="announce__inner">
+      <p class="announce__msg is-active">Free shipping across India<span class="announce__extra"><span class="announce__sep"></span>Luxury in every drop</span></p>
+      <p class="announce__msg">A complimentary sample above ₹999</p>
+      <p class="announce__msg">The Discovery Set<span class="announce__extra">&nbsp;— four 8 ml tester sprays for ₹199</span></p>
+    </div>
+  </div>
+
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <button class="icon-btn header__burger" type="button" data-open="menu" aria-label="Open menu"><span data-icon="menu"></span></button>
+
+      <a class="brand" href="#/" aria-label="Fragrance Theory — home">
+        <span data-logo="brand__mark"></span>
+        <span class="brand__rule" aria-hidden="true"></span>
+        <span class="brand__text">
+          <span class="brand__name">Fragrance Theory</span>
+          <span class="brand__tag">Elegance in every drop.</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__link" href="#/" data-nav="home">Home</a>
+        <div class="nav__item" data-mega-item>
+          <a class="nav__link" href="#/shop" data-nav="shop" aria-haspopup="true">Shop <span data-icon="chevD"></span></a>
+          <div class="mega" data-mega></div>
+        </div>
+        <a class="nav__link" href="#/product/discovery-set" data-nav="gift">Sets</a>
+        <a class="nav__link" href="#/about" data-nav="about">Our Story</a>
+        <a class="nav__link" href="#/contact" data-nav="contact">Contact</a>
+        <span class="nav__ink" aria-hidden="true" data-nav-ink></span>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" type="button" data-open="search" aria-label="Search"><span data-icon="search"></span></button>
+        <a class="icon-btn hide-sm" href="#/account" aria-label="Account"><span data-icon="user"></span></a>
+        <a class="icon-btn hide-sm" href="#/wishlist" aria-label="Wishlist"><span data-icon="heart"></span><span class="count" data-wish-count hidden>0</span></a>
+        <button class="icon-btn cart-btn" type="button" data-open="cart" aria-label="Open bag"><span data-icon="bag"></span><span class="count" data-cart-count hidden>0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="main" tabindex="-1"></main>
+
+  <footer class="footer" data-anim-zone>
+    <span class="wave wave--top" style="--wave-c:var(--bg)" aria-hidden="true"></span>
+    <div class="footer__news">
+      <div class="container footer__news-inner" data-reveal>
+        <div>
+          <p class="eyebrow eyebrow--gold">The Theory Letter</p>
+          <h2 class="footer__news-title">Be the first to know.</h2>
+          <p class="footer__news-text">New edits, restocks and private offers — a few times a month, never more.</p>
+        </div>
+        <form class="news-form" data-newsletter novalidate>
+          <div class="news-form__row">
+            <input type="email" required placeholder="Your email address" aria-label="Email address" autocomplete="email">
+            <button class="btn btn--gold" type="submit">Subscribe</button>
+          </div>
+          <p class="news-form__ok"><span data-icon="check"></span> Thank you — you’re on the list.</p>
+          <p class="news-form__err">Please enter a valid email address.</p>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#/">
+          <span data-logo="brand__mark"></span>
+          <span class="brand__text"><span class="brand__name">Fragrance Theory</span><span class="brand__tag">Elegance in every drop.</span></span>
+        </a>
+        <p>Perfumes and attars crafted to leave a lasting impression — blended with care and delivered across India.</p>
+        <div class="footer__social">
+          <a class="icon-btn icon-btn--ring" href="#" data-ig target="_blank" rel="noopener" aria-label="Instagram"><span data-icon="instagram"></span></a>
+          <a class="icon-btn icon-btn--ring" href="#/contact" aria-label="WhatsApp"><span data-icon="whatsapp"></span></a>
+          <a class="icon-btn icon-btn--ring" href="#/contact" aria-label="Email"><span data-icon="mail"></span></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__h">Collections</h3>
+        <ul data-footer-collections></ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__h">Shop</h3>
+        <ul>
+          <li><a href="#/shop">All fragrances</a></li>
+          <li><a href="#/product/discovery-set">The Discovery Set</a></li>
+          <li><a href="#/product/attar-set">The Attar Set</a></li>
+          <li><a href="#/wishlist">Wishlist</a></li>
+          <li><a href="#/cart">Your bag</a></li>
+          <li><a href="#/account">Account</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__h">Help</h3>
+        <ul>
+          <li><a href="#/contact">Contact us</a></li>
+          <li><a href="#/info/shipping">Shipping &amp; delivery</a></li>
+          <li><a href="#/info/returns">Returns</a></li>
+          <li><a href="#/info/faq">FAQs</a></li>
+          <li><a href="#/about">Our story</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__base">
+      <p>© <span data-year>2026</span> Fragrance Theory. All rights reserved.</p>
+      <p class="footer__legal"><a href="#/info/privacy">Privacy</a><a href="#/info/terms">Terms</a></p>
+      <p class="footer__pay">UPI · Visa · Mastercard · RuPay · Cash on delivery</p>
+    </div>
+  </footer>
+
+  <!-- Overlays -->
+  <div class="scrim" data-close aria-hidden="true"></div>
+
+  <aside class="drawer drawer--cart" data-drawer="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true" inert>
+    <div class="drawer__head">
+      <h2 class="drawer__title" id="cartTitle">Your Bag <span data-cart-count-inline></span></h2>
+      <button class="icon-btn" type="button" data-close aria-label="Close bag"><span data-icon="close"></span></button>
+    </div>
+    <div class="drawer__body" data-cart-body></div>
+    <div class="drawer__foot" data-cart-foot hidden></div>
+  </aside>
+
+  <aside class="drawer drawer--menu" data-drawer="menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true" inert>
+    <div class="drawer__head">
+      <a class="brand brand--drawer" href="#/"><span data-logo="brand__mark"></span><span class="brand__text"><span class="brand__name">Fragrance Theory</span></span></a>
+      <button class="icon-btn" type="button" data-close aria-label="Close menu"><span data-icon="close"></span></button>
+    </div>
+    <nav class="m-nav" data-mobile-nav aria-label="Mobile"></nav>
+    <div class="m-nav__foot">
+      <p class="eyebrow">Free shipping across India</p>
+      <a class="link-u" href="#" data-ig target="_blank" rel="noopener"><span data-icon="instagram"></span> Follow us on Instagram</a>
+    </div>
+  </aside>
+
+  <div class="search" data-drawer="search" role="dialog" aria-modal="true" aria-label="Search" aria-hidden="true" inert>
+    <div class="container search__inner">
+      <form class="search__form" data-search-form role="search">
+        <span data-icon="search"></span>
+        <input class="search__input" type="search" placeholder="Search a scent, note or collection" autocomplete="off" aria-label="Search" data-search-input>
+        <button class="icon-btn" type="button" data-close aria-label="Close search"><span data-icon="close"></span></button>
+      </form>
+      <div class="search__body" data-search-body></div>
+    </div>
+  </div>
+
+  <div class="toasts" data-toasts aria-live="polite"></div>
+
+  <script src="assets/js/settings.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/ui.js" defer></script>
+  <script src="assets/js/silk.js" defer></script>
+  <script src="assets/js/pricing.js" defer></script>
+  <script src="assets/js/store.js" defer></script>
+  <script src="assets/js/views.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

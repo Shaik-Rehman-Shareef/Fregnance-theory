@@ -1,0 +1,12 @@
+# local backup of the previous version (git history replaces it)
+_v1/
+
+# the server's secrets and live data — never commit these
+.env
+server/.env
+server/data/
+
+# editor / OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
